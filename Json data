@@ -14,4 +14,5 @@
 {    "name": "AN014-H",     "pkg": "com.andesigns.an014",     "icon": "https://cdn.jsdelivr.net/gh/anwatchdesigns/watch-assets@main/AN014%20Carousell.webp" },
 {    "name": "AN015-D",     "pkg": "com.andesigns.an015",     "icon": "https://cdn.jsdelivr.net/gh/anwatchdesigns/watch-assets@main/AN015%20Carousell.webp" },
 {    "name": "AN016-D",     "pkg": "com.andesigns.an016",     "icon": "https://cdn.jsdelivr.net/gh/anwatchdesigns/watch-assets@main/AN016%20Carousell.webp" }]
-{    "name": "AN017-D",     "pkg": "com.andesigns.an017",     "icon": "https://cdn.jsdelivr.net/gh/anwatchdesigns/watch-assets@main/AN017%20Carousell.webp" }
+{    "name": "AN017-D",     "pkg": "com.andesigns.an017",     "icon": "https://cdn.jsdelivr.net/gh/anwatchdesigns/watch-assets@main/AN017%20Carousell.webp" },
+{    "name": "AN018-D",     "pkg": "com.andesigns.an018",     "icon": "https://cdn.jsdelivr.net/gh/anwatchdesigns/watch-assets@main/AN018%20Carousell.webp" }
